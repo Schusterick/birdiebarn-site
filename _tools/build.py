@@ -10,7 +10,7 @@ import json, os, re, html
 SITE = "https://birdiebarnapps.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSS_V = "4"
-FORM_ACTION = "https://formsubmit.co/wschusterick@gmail.com"
+FORM_ACTION = "https://formsubmit.co/a97bdecb6f7c45dbaf05e9ca711596be"
 
 SERVICES = [
     ("resume-websites", "Résumé &amp; personal websites", "Résumé website design"),
@@ -553,7 +553,7 @@ def privacy():
   <p class="label red">Birdie Barn LLC</p>
   <h1 style="margin-top:14px">Privacy Policy</h1>
   <div class="updated">Last updated: {upd}</div>
-{inner_html.rstrip()}
+  {inner_html.strip()}
   <a class="back" href="/">← Back to Birdie Barn</a>
 </div></main>
 '''
